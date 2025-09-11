@@ -57,6 +57,26 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        discovery: {
+          DEFAULT: "hsl(var(--discovery))",
+          foreground: "hsl(var(--discovery-foreground))",
+        },
+        creation: {
+          DEFAULT: "hsl(var(--creation))",
+          foreground: "hsl(var(--creation-foreground))",
+        },
+        productivity: {
+          DEFAULT: "hsl(var(--productivity))",
+          foreground: "hsl(var(--productivity-foreground))",
+        },
+        wellness: {
+          DEFAULT: "hsl(var(--wellness))",
+          foreground: "hsl(var(--wellness-foreground))",
+        },
+        promptlab: {
+          DEFAULT: "hsl(var(--promptlab))",
+          foreground: "hsl(var(--promptlab-foreground))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",

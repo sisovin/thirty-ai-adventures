@@ -2,9 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* 30-Day AI Challenge Design System - Modern, vibrant colors and gradients */
 
 @layer base {
   :root {
@@ -53,6 +51,31 @@ All colors MUST be HSL.
     --sidebar-border: 220 13% 91%;
 
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* AI Challenge Category Colors */
+    --discovery: 219 92% 62%;
+    --discovery-foreground: 0 0% 100%;
+    --creation: 142 76% 36%;
+    --creation-foreground: 0 0% 100%;
+    --productivity: 43 96% 56%;
+    --productivity-foreground: 222.2 84% 4.9%;
+    --wellness: 24 95% 53%;
+    --wellness-foreground: 0 0% 100%;
+    --promptlab: 0 84% 60%;
+    --promptlab-foreground: 0 0% 100%;
+
+    /* Challenge Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(219 92% 62%), hsl(142 76% 36%), hsl(43 96% 56%));
+    --gradient-discovery: linear-gradient(135deg, hsl(219 92% 62%) 0%, hsl(219 92% 52%) 100%);
+    --gradient-creation: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(142 76% 26%) 100%);
+    --gradient-productivity: linear-gradient(135deg, hsl(43 96% 56%) 0%, hsl(43 96% 46%) 100%);
+    --gradient-wellness: linear-gradient(135deg, hsl(24 95% 53%) 0%, hsl(24 95% 43%) 100%);
+    --gradient-promptlab: linear-gradient(135deg, hsl(0 84% 60%) 0%, hsl(0 84% 50%) 100%);
+
+    /* Shadows and Effects */
+    --shadow-category: 0 10px 30px -10px hsl(var(--primary) / 0.2);
+    --shadow-hero: 0 25px 50px -12px hsl(var(--primary) / 0.25);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .dark {
