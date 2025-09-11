@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { CategorySection } from "@/components/CategorySection";
 import { ProgressTracker } from "@/components/ProgressTracker";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { ArrowRight, Sparkles, Brain, Rocket } from "lucide-react";
 
 const challengeData = {
@@ -55,10 +57,12 @@ const Index = () => {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-40"></div>
+    <>
+      <Header />
+      <main className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 pt-16">
+        {/* Hero Section */}
+        <section id="challenge" className="relative overflow-hidden">
+          <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-40"></div>
         
         <div className="container mx-auto px-4 py-16 md:py-24 relative">
           <div className="max-w-4xl mx-auto text-center">
@@ -126,7 +130,7 @@ const Index = () => {
       </section>
 
       {/* Challenge Categories */}
-      <section className="container mx-auto px-4 py-8">
+      <section id="categories" className="container mx-auto px-4 py-8">
         <CategorySection
           title="01_Discovery"
           categoryKey="discovery"
@@ -164,7 +168,7 @@ const Index = () => {
       </section>
 
       {/* Footer CTA */}
-      <section className="bg-gradient-to-r from-discovery via-creation to-wellness py-16">
+      <section id="community" className="bg-gradient-to-r from-discovery via-creation to-wellness py-16">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Ready to Transform Your AI Journey?
@@ -179,6 +183,8 @@ const Index = () => {
         </div>
       </section>
     </main>
+    <Footer />
+  </>
   );
 };
 
